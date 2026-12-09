@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>인터넷 놀이터 70 — 유튜브 말고, 오늘은 뭐 하고 놀까?</title>
-<meta name="description" content="퇴근 후·주말에 즐기는 무료 중심 사이트 70곳. 골프·자동차·음악·추억·여행·투자·AI·두뇌 게임까지, 사이트 점검 메모를 함께 담았습니다.">
+<title>나만의 지구 여행 — 여행과 자연, 별이 있는 인터넷 놀이터</title>
+<meta name="description" content="국내외 여행, 자연 풍경, 별과 은하수를 중심으로 모은 무료 중심 사이트 93곳. 골프·자동차·음악·추억·AI·두뇌 게임까지, 사이트 점검 메모를 함께 담았습니다.">
 <link rel="preconnect" href="https://cdn.jsdelivr.net">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -195,16 +195,17 @@ footer p{margin:6px 0}
 @media print{.top,.tools,.sheet,.sheet-bg,.passport,.hero-actions,#pass-sec{display:none!important}.site{break-inside:avoid}.s-desc{-webkit-line-clamp:unset}body::before{display:none}}
 
 section[id]{scroll-margin-top:70px}.sheet:not(.on){visibility:hidden}.sheet.on{visibility:visible}.reveal{opacity:1;transform:none}.site .s-desc{-webkit-line-clamp:3}.search:focus-within{outline:3px solid var(--sun)}@media(max-width:480px){.tools{position:relative;top:auto}.hero{padding-top:24px}.globe-box{max-width:290px}.sheet{max-height:90dvh}.chip{min-height:44px}}
+.quick-row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:0 0 18px}.quick{font:inherit;font-weight:800;font-size:15px;text-align:left;padding:14px 16px;border-radius:14px;border:2px solid #1B2A2F;background:#FBF8F1;color:#1B2A2F;cursor:pointer;box-shadow:3px 3px 0 #1B2A2F;transition:transform .12s}.quick:hover{transform:translate(-1px,-1px)}.quick:focus-visible{outline:3px solid #E9A23B}@media(max-width:480px){.quick{font-size:14px;padding:12px}}
 </style>
 </head>
 <body>
 
 <header class="top">
   <div class="wrap">
-    <a class="brand" href="#top">인터넷 놀이터 <b class="n-total">70</b></a>
+    <a class="brand" href="#top">나만의 지구 여행 <b class="n-total">93</b></a>
     <a class="passport-pill" href="#passport" aria-label="내 탐험 여권 보기">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"/><circle cx="12" cy="10" r="3.5"/><path d="M8 17h8"/></svg>
-      <span id="pill-count">0</span>/<span class="n-total">70</span> 도장
+      <span id="pill-count">0</span>/<span class="n-total">93</span> 도장
     </a>
   </div>
 </header>
@@ -214,18 +215,24 @@ section[id]{scroll-margin-top:70px}.sheet:not(.on){visibility:hidden}.sheet.on{v
 <section class="hero">
   <div class="wrap hero-grid">
     <div class="reveal">
-      <span class="kicker">퇴근 후 · 주말 · 커피 한 잔 · 2026.12.10 사이트 점검</span>
-      <h1><span class="strike">유튜브 말고,</span>오늘은 <em>뭐 하고</em><br>놀까?</h1>
-      <p class="lead">골프장을 3D로 미리 걷고, 타고 싶은 차를 나란히 세워 보고, 1980년대 노래와 오락실 게임으로 돌아가 보세요. 설치 없이 브라우저로 즐기는 나만의 놀이터 <span class="n-total">70</span>곳을 모았습니다.</p>
+      <span class="kicker">여행 · 자연 · 별이 있는 인터넷 놀이터 · 2026.12.10 사이트 점검</span>
+      <h1><span class="strike">유튜브 말고,</span>오늘은 <em>어디로</em><br>떠날까?</h1>
+      <p class="lead">퇴근 후에는 학교 생각을 잠시 내려놓고, 알프스와 피오르를 하늘에서 내려다보고, 남파랑길 다음 구간을 고르고, 오늘 밤 창원 하늘의 별자리를 찾아보세요. 여행과 자연, 별을 중심으로 고른 <span class="n-total">93</span>곳입니다.</p>
+      <div class="quick-row" role="group" aria-label="바로가기">
+        <button class="quick" type="button" data-cat="nature">🏞️ 오늘의 아름다운 풍경</button>
+        <button class="quick" type="button" data-cat="star">🌌 오늘 밤의 별자리</button>
+        <button class="quick" type="button" data-cat="korea">🚶 떠나고 싶은 국내 여행지</button>
+        <button class="quick" type="button" data-cat="world">🗺️ 언젠가 가보고 싶은 세계의 절경</button>
+      </div>
       <div class="hero-actions">
         <button class="btn primary" id="hero-random" type="button">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M2 12h14M12 6l6 6-6 6"/><path d="M20 4v16"/></svg>
           아무 데나 떠나기
         </button>
-        <a class="btn" href="#explore"><span class="n-total">70</span>곳 둘러보기</a>
+        <a class="btn" href="#explore"><span class="n-total">93</span>곳 둘러보기</a>
       </div>
       <div class="facts">
-        <div class="fact"><b id="f-total" class="n-total">70</b><span>사이트</span></div>
+        <div class="fact"><b id="f-total" class="n-total">93</b><span>사이트</span></div>
         <div class="fact"><b id="f-free">0</b><span>핵심 기능 무료</span></div>
         <div class="fact"><b id="f-cats">10</b><span>놀이 테마</span></div>
       </div>
@@ -260,7 +267,7 @@ section[id]{scroll-margin-top:70px}.sheet:not(.on){visibility:hidden}.sheet.on{v
   <div class="wrap pass-stage">
     <div class="pass-intro reveal">
       <h2><small>SIGNATURE · 랜덤 탑승권</small>지금 기분대로<br>한 곳만 골라 드려요</h2>
-      <p>무엇을 볼지 고민될 때 기분을 고르고 탑승권을 뽑으세요. <span class="n-total">70</span>곳 가운데 한 곳으로 안내합니다.</p>
+      <p>무엇을 볼지 고민될 때 기분을 고르고 탑승권을 뽑으세요. <span class="n-total">93</span>곳 가운데 한 곳으로 안내합니다.</p>
       <div class="mood-row" role="group" aria-label="기분 고르기">
         <button class="chip" type="button" data-mood="" aria-pressed="true">아무거나</button>
         <button class="chip" type="button" data-mood="휴식" aria-pressed="false">😌 쉬고 싶어</button>
@@ -268,6 +275,7 @@ section[id]{scroll-margin-top:70px}.sheet:not(.on){visibility:hidden}.sheet.on{v
         <button class="chip" type="button" data-mood="탐구" aria-pressed="false">🔍 궁금해</button>
         <button class="chip" type="button" data-mood="창작" aria-pressed="false">✏️ 만들고 싶어</button>
         <button class="chip" type="button" data-mood="추억" aria-pressed="false">📼 옛날 생각</button>
+        <button class="chip" type="button" data-mood="별" aria-pressed="false">🌌 별 보고 싶어</button>
       </div>
       <button class="btn primary" type="button" id="draw">탑승권 뽑기</button>
     </div>
@@ -284,14 +292,14 @@ section[id]{scroll-margin-top:70px}.sheet:not(.on){visibility:hidden}.sheet.on{v
 <section id="explore">
   <div class="wrap">
     <div class="sec-head reveal">
-      <h2><small><span class="n-total">70</span> DESTINATIONS</small>열 갈래 놀이 지도</h2>
+      <h2><small><span class="n-total">93</span> DESTINATIONS</small>여행·자연·별 중심 놀이 지도</h2>
       <p class="note">카드를 누르면 즐기는 방법, 무료 범위·주의할 점, 생각해 볼 거리를 볼 수 있습니다.</p>
     </div>
     <div class="tools">
       <label class="search">
         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
         <span class="sr">사이트 검색</span>
-        <input id="q" type="search" placeholder="검색: 골프, 자동차, 80년대, 주식, AI…" autocomplete="off">
+        <input id="q" type="search" placeholder="검색: 은하수, 오로라, 알프스, 둘레길, 골프…" autocomplete="off">
       </label>
       <div class="filter-row" id="cat-filters" role="group" aria-label="테마 필터"></div>
       <div class="filter-row" id="free-filters" role="group" aria-label="무료 범위 필터"></div>
@@ -304,11 +312,11 @@ section[id]{scroll-margin-top:70px}.sheet:not(.on){visibility:hidden}.sheet.on{v
 <!-- INFOGRAPHIC -->
 <section>
   <div class="wrap">
-    <div class="sec-head reveal"><h2><small>AT A GLANCE</small>숫자로 보는 <span class="n-total">70</span>곳</h2></div>
+    <div class="sec-head reveal"><h2><small>AT A GLANCE</small>숫자로 보는 <span class="n-total">93</span>곳</h2></div>
     <div class="info">
       <div class="panel reveal">
         <h3>테마별 사이트 수</h3>
-        <p class="note">이 페이지에 실린 <span class="n-total">70</span>곳을 테마별로 센 결과입니다.</p>
+        <p class="note">이 페이지에 실린 <span class="n-total">93</span>곳을 테마별로 센 결과입니다.</p>
         <div id="cat-bars"></div>
       </div>
       <div class="panel reveal">
@@ -328,7 +336,7 @@ section[id]{scroll-margin-top:70px}.sheet:not(.on){visibility:hidden}.sheet.on{v
     <div class="sec-head reveal"><h2><small>FACT CHECK</small>원래 글에서 바로잡은 것</h2><p class="note">기존 검증 메모를 정리하고 변동 가능성이 큰 수치와 표현을 보완했습니다.</p></div>
     <div class="fixes">
       <div class="fix reveal"><span class="tag">주소 변경</span><p><b>KMDb VOD</b> kmdb.or.kr/vod 는 오류 페이지가 떠서 → <b>kmdb.or.kr/vod/main</b>으로 고쳤습니다.</p></div>
-      <div class="fix reveal"><span class="tag ok">전체 점검</span><p>2026.12.10 기존 36곳과 새로 넣은 34곳의 주소를 모두 열어 확인했습니다. 자동 접속을 막는 사이트는 공식 안내·보도 자료로 운영 여부를 확인했습니다.</p></div>
+      <div class="fix reveal"><span class="tag ok">전체 점검</span><p>2026.12.10 기존 36곳과 새로 넣은 57곳, 모두 93곳의 주소를 열어 확인했습니다. 자동 접속을 막는 사이트는 공식 안내·보도 자료로 운영 여부를 확인했습니다.</p></div>
       <div class="fix reveal"><span class="tag">주소 변경</span><p><b>NASA Eyes</b> eyes.nasa.gov → <b>science.nasa.gov/eyes</b>로 자동 연결됩니다.</p></div>
       <div class="fix reveal"><span class="tag">주소 변경</span><p><b>Stellarium Web</b> stellarium-web.org → <b>stellarium.com/sky</b>로 자동 연결됩니다.</p></div>
       <div class="fix reveal"><span class="tag">이름 변경</span><p><b>Drive &amp; Listen</b> drivenlisten.com → <b>Drive From Home(drivefromhome.com)</b>으로 연결됩니다. 여러 도시를 현지 FM 라디오와 함께 달리는 서비스입니다.</p></div>
@@ -357,7 +365,7 @@ section[id]{scroll-margin-top:70px}.sheet:not(.on){visibility:hidden}.sheet.on{v
 <footer>
   <div class="wrap">
     <p><b>추가 확인 출처</b> <a href="https://earth.fm/become-a-member/" target="_blank" rel="noopener noreferrer">Earth.fm 회원 안내</a> · <a href="https://www.flightradar24.com/premium/" target="_blank" rel="noopener noreferrer">Flightradar24 요금제</a> · 신규 사이트는 각 카드의 공식 링크 참고.</p><p><b>기준일</b> 2026년 12월 9일 · 기존 자료를 바탕으로 일부 공식 페이지를 재확인하고 신규 사이트 5곳을 추가했습니다. 모든 사이트의 실제 기능과 무료 정책을 재시험한 것은 아닙니다.</p>
-    <p>2026.12.10에 70곳 전체의 주소를 점검했습니다. Golfapedia·Slow Roads·Internet Arcade·Radiooooo 등 자동 접속을 막는 사이트는 공식 안내와 보도 자료로 운영 여부를 확인했습니다. 무료 범위는 수시로 바뀌며, 모든 휴대폰에서의 작동은 실기기로 시험하지 않았습니다.</p>
+    <p>2026.12.10에 93곳 전체의 주소를 점검했습니다. Golfapedia·Slow Roads·Internet Arcade·Radiooooo·국립공원공단·DarkSky 등 자동 접속을 막는 사이트는 공식 안내와 보도 자료로 운영 여부를 확인했습니다. 무료 범위는 수시로 바뀌며, 모든 휴대폰에서의 작동은 실기기로 시험하지 않았습니다.</p>
     <p>무료로 <b>볼 수 있다</b>는 것과 자유롭게 <b>재배포·재사용할 수 있다</b>는 것은 다릅니다. 자료를 쓸 때는 각 사이트의 라이선스를 꼭 확인하세요. 해외 사이트는 크롬의 ‘한국어로 번역’ 기능을 쓰면 편리합니다.</p>
   </div>
 </footer>
@@ -374,6 +382,14 @@ section[id]{scroll-margin-top:70px}.sheet:not(.on){visibility:hidden}.sheet.on{v
 (function(){
 "use strict";
 var CATS = [
+  {id:"world", name:"해외여행·세계 탐험", short:"해외여행", desc:"버킷리스트 여행지를 미리 걷고 길을 찾아보기", color:"#C8412A",
+   icon:'<circle cx="21" cy="21" r="17" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M4 21h34M21 4c6 6 6 28 0 34M21 4c-6 6-6 28 0 34" fill="none" stroke="currentColor" stroke-width="2"/>'},
+  {id:"korea", name:"국내여행·숨은 명소", short:"국내여행", desc:"걷기길, 휴양림, 국립공원, 제주까지", color:"#D9653B",
+   icon:'<path d="M4 34l11-18 7 10 5-7 11 15z" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/><circle cx="31" cy="10" r="4" fill="currentColor"/>'},
+  {id:"nature", name:"자연 풍경·실시간 감상", short:"자연 풍경", desc:"절경 파노라마와 세계의 창밖, 야생 라이브캠", color:"#2E8B6E",
+   icon:'<path d="M21 5c7 6 10 12 10 18a10 10 0 0 1-20 0c0-6 3-12 10-18z" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M21 37V20" stroke="currentColor" stroke-width="2.5"/>'},
+  {id:"star", name:"별·은하수·오로라", short:"별·밤하늘", desc:"오늘 밤 별자리, 관측 예보, 세계 천문대 생중계", color:"#2B3A78",
+   icon:'<path d="M21 4l4.5 10.5L37 16l-8.7 7.6L31 35l-10-6-10 6 2.7-11.4L5 16l11.5-1.5z" fill="currentColor"/>'},
   {id:"drive", name:"골프·자동차·드라이브", short:"골프·자동차", desc:"코스를 미리 걷고, 차를 비교하고, 끝없이 달리기", color:"#2F7D4A",
    icon:'<path d="M14 36V6l16 6-16 6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/><ellipse cx="21" cy="36" rx="14" ry="3" fill="currentColor" opacity=".5"/>'},
   {id:"music", name:"음악·추억·옛날 게임", short:"음악·추억", desc:"그 시절 노래와 오락실, 옛 인터넷으로", color:"#9B3D7A",
@@ -382,8 +398,6 @@ var CATS = [
    icon:'<path d="M5 32l10-10 7 6 14-15" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M28 13h8v8" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>'},
   {id:"digital", name:"IT·AI·디지털 창작", short:"IT·AI", desc:"AI 데모를 돌려 보고 웹 디자인 아이디어 얻기", color:"#4A4FA8",
    icon:'<path d="M14 12l-9 9 9 9M28 12l9 9-9 9M24 8l-6 26" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>'},
-  {id:"travel", name:"집에서 떠나는 세계여행", short:"세계여행", desc:"라디오·창밖·거리 풍경으로 떠나는 랜선 여행", color:"#C8412A",
-   icon:'<circle cx="21" cy="21" r="17" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M4 21h34M21 4c6 6 6 28 0 34M21 4c-6 6-6 28 0 34" fill="none" stroke="currentColor" stroke-width="2"/>'},
   {id:"science", name:"우주·과학·자연 탐험", short:"우주·과학", desc:"실제 관측 데이터로 보는 하늘·바람·야생", color:"#3C6E9E",
    icon:'<circle cx="21" cy="21" r="8" fill="currentColor"/><ellipse cx="21" cy="21" rx="18" ry="7" fill="none" stroke="currentColor" stroke-width="2.5" transform="rotate(-25 21 21)"/>'},
   {id:"culture", name:"미술·역사·영화·독서", short:"문화·역사", desc:"박물관·기록원·영상자료원을 손안에", color:"#8A5A2B",
@@ -400,58 +414,58 @@ var CHECK = {direct:"공식 페이지 접속 확인", search:"자동 접속 제�
 
 var S = [
  // travel
- {n:"Radio Garden",t:"지구본으로 세계 라디오 듣기",u:"https://radio.garden/",c:"travel",f:"basic",m:["여행","휴식"],k:"라디오 음악 외국어 여행",
+ {n:"Radio Garden",t:"지구본으로 세계 라디오 듣기",u:"https://radio.garden/",c:"world",f:"basic",m:["여행","휴식"],k:"라디오 음악 외국어 여행",
   d:"지구본을 돌려 도시의 초록 점을 누르면 그 지역에서 방송 중인 인터넷 라디오가 나옵니다. 음악뿐 아니라 현지 광고와 진행자의 말투까지 들려 여행 온 기분이 납니다.",
   tip:"여행 갈 도시를 미리 찍어 현지 방송을 들어 보세요. 외국어 듣기 연습에도 좋습니다.",
   w:"국가별 저작권 문제로 지역 제한이 있습니다(예: 영국에서는 해외 방송 청취 제한). 일부 방송국은 연결되지 않을 수 있습니다.",
   q:"같은 시각 서울과 파리의 라디오는 어떤 장르를 더 많이 틀까? 나라별 방송 문화의 차이는 어디서 올까?",ch:"direct",pick:true},
- {n:"WindowSwap",t:"세계 곳곳의 창밖 풍경",u:"https://www.window-swap.com/",c:"travel",f:"basic",m:["휴식","여행"],k:"창문 풍경 힐링 일상",
+ {n:"WindowSwap",t:"세계 곳곳의 창밖 풍경",u:"https://www.window-swap.com/",c:"nature",f:"basic",m:["휴식","여행"],k:"창문 풍경 힐링 일상",
   d:"세계의 실제 사람들이 자기 집 창밖을 찍어 올린 영상을 감상합니다. 버튼을 누를 때마다 다른 나라의 창문이 열리고, 생활 소리도 함께 들립니다.",
   tip:"공부하다 쉴 때 5분만 틀어 두면 잠깐 여행 온 듯한 기분 전환이 됩니다. 내 창밖 영상을 올려 참여할 수도 있습니다.",
   w:"공식 페이지에 유료·무료 구분이 명시되어 있지 않습니다. 영상은 실시간이 아닌 녹화본입니다.",
   q:"창밖 풍경만 보고 그 나라의 기후·건축·생활 방식을 몇 가지나 추리할 수 있을까?",ch:"direct"},
- {n:"Drive From Home",t:"현지 라디오 들으며 해외 드라이브",u:"https://drivefromhome.com/",c:"travel",f:"basic",m:["여행","휴식"],k:"드라이브 도시 라디오 drive listen",
+ {n:"Drive From Home",t:"현지 라디오 들으며 해외 드라이브",u:"https://drivefromhome.com/",c:"world",f:"basic",m:["여행","휴식"],k:"드라이브 도시 라디오 drive listen",
   d:"예전 이름은 Drive & Listen입니다. 세계 여러 도시의 도로를 달리는 영상을 보며 현지 FM 라디오를 함께 들을 수 있습니다.",
   tip:"여행 전 그 도시의 거리 분위기와 교통 흐름을 미리 보는 ‘사전 답사’용으로 좋습니다.",
   w:"주행 영상은 녹화본이며 광고가 표시됩니다. 예전 주소(drivenlisten.com)는 새 주소로 연결됩니다.",
   q:"도시마다 차선 폭, 신호 체계, 차종 구성은 어떻게 다를까? 교통 정책과 어떤 관련이 있을까?",ch:"direct",pick:true},
- {n:"Google Earth",t:"위성사진과 3D로 지구 구석구석",u:"https://earth.google.com/web/",c:"travel",f:"free",m:["여행","탐구"],k:"지도 위성 3D 지리",
+ {n:"Google Earth",t:"위성사진과 3D로 지구 구석구석",u:"https://earth.google.com/web/",c:"world",f:"free",m:["여행","탐구"],k:"지도 위성 3D 지리",
   d:"위성사진과 3D 지형으로 세계의 도시·산맥·관광지를 날아다니듯 탐험합니다. 내 동네부터 그랜드캐니언까지 같은 화면에서 볼 수 있습니다.",
   tip:"‘Voyager’ 메뉴의 테마 여행 코스를 따라가 보세요. 수학여행지 사전 조사에도 쓸 수 있습니다.",
   w:"일부 휴대폰이나 브라우저에서는 열리지 않습니다. PC의 크롬 브라우저 사용을 권합니다.",
   q:"우리 학교 주변을 10년 전 사진과 비교하면 무엇이 달라졌을까?",ch:"direct"},
- {n:"SkylineWebcams",t:"세계 관광지 실시간 웹캠",u:"https://www.skylinewebcams.com/",c:"travel",f:"partial",m:["여행","휴식"],k:"웹캠 실시간 관광지 유럽",
+ {n:"SkylineWebcams",t:"세계 관광지 실시간 웹캠",u:"https://www.skylinewebcams.com/",c:"nature",f:"partial",m:["여행","휴식"],k:"웹캠 실시간 관광지 유럽",
   d:"로마 트레비 분수, 뉴욕 타임스스퀘어, 몰디브 해변 같은 유명 관광지의 실시간 HD 웹캠을 볼 수 있습니다.",
   tip:"한국 저녁 시간에 유럽을 보면 그곳은 아침이나 낮입니다. 시차를 눈으로 느껴 보세요.",
   w:"‘Go Premium’ 유료 옵션이 있습니다. 카메라 상태에 따라 방송이 끊길 수 있습니다.",
   q:"같은 순간 세계 여러 도시의 하늘 밝기가 다른 이유를 지구의 자전으로 설명해 보자.",ch:"direct"},
- {n:"MapCrunch",t:"버튼 하나로 무작위 세계여행",u:"https://www.mapcrunch.com/",c:"travel",f:"free",m:["여행","탐구"],k:"스트리트뷰 랜덤 나라 맞히기",
+ {n:"MapCrunch",t:"버튼 하나로 무작위 세계여행",u:"https://www.mapcrunch.com/",c:"world",f:"free",m:["여행","탐구"],k:"스트리트뷰 랜덤 나라 맞히기",
   d:"버튼을 누르면 구글 스트리트뷰로 세계 어딘가의 거리에 순간 이동합니다. 대륙이나 나라를 골라 범위를 좁힐 수도 있습니다.",
   tip:"친구와 ‘어느 나라일까?’ 맞히기 게임을 해 보세요. 표지판 글자, 차선 색, 전봇대 모양이 단서가 됩니다.",
   w:"외딴 지역이 나오면 풍경이 단조로울 수 있습니다.",
   q:"풍경 속 어떤 단서(언어·식생·도로 표지)가 나라를 맞히는 데 가장 결정적이었을까?",ch:"direct"},
  // science
- {n:"NASA Eyes",t:"NASA 실제 데이터로 우주 탐사",u:"https://science.nasa.gov/eyes/",c:"science",f:"free",m:["탐구"],k:"우주 태양계 소행성 탐사선 천문",
+ {n:"NASA Eyes",t:"NASA 실제 데이터로 우주 탐사",u:"https://science.nasa.gov/eyes/",c:"star",f:"free",m:["별","탐구"],k:"우주 태양계 소행성 탐사선 천문",
   d:"NASA의 실제 데이터로 만든 3D 시각화 앱 모음입니다. 태양계, 소행성, 지구, 외계행성, 화성 탐사 등을 브라우저에서 바로 탐색할 수 있습니다.",
   tip:"‘Eyes on the Solar System’에서 시간을 빨리 감아 보이저호가 어디까지 갔는지 따라가 보세요.",
   w:"실제 눈으로 본 장면이 아니라 관측 자료와 모델을 시각화한 화면입니다. 예전 주소(eyes.nasa.gov)는 새 주소로 연결됩니다.",
   q:"우주 탐사선은 왜 목표 행성으로 곧장 가지 않고 다른 행성 옆을 돌아서 갈까?",ch:"direct",pick:true},
- {n:"Stellarium Web",t:"오늘 밤 우리 동네 별자리",u:"https://stellarium.com/sky",c:"science",f:"basic",m:["탐구","휴식"],k:"별자리 천체 행성 밤하늘",
+ {n:"Stellarium Web",t:"오늘 밤 우리 동네 별자리",u:"https://stellarium.com/sky",c:"star",f:"basic",m:["별","탐구","휴식"],k:"별자리 천체 행성 밤하늘",
   d:"날짜·시간·위치를 맞추면 그 순간 하늘에 뜬 별자리와 행성, 위성을 보여 주는 온라인 천체관입니다.",
   tip:"위치를 ‘창원’으로 맞추고 오늘 밤 밝게 빛나는 점이 무엇인지 확인해 보세요.",
   w:"구름이나 빛공해 때문에 실제 하늘과 다를 수 있습니다. 예전 주소(stellarium-web.org)는 새 주소로 연결됩니다.",
   q:"계절마다 보이는 별자리가 달라지는 이유는 무엇일까?",ch:"direct"},
- {n:"Earth Nullschool",t:"살아 움직이는 지구의 바람과 바다",u:"https://earth.nullschool.net/",c:"science",f:"free",m:["탐구","휴식"],k:"바람 해류 미세먼지 기상 지구과학",
+ {n:"Earth Nullschool",t:"살아 움직이는 지구의 바람과 바다",u:"https://earth.nullschool.net/",c:"nature",f:"free",m:["탐구","휴식"],k:"바람 해류 미세먼지 기상 지구과학",
   d:"슈퍼컴퓨터 예보를 바탕으로 바람·기온·해류·파도·미세먼지·이산화탄소를 움직이는 지도로 보여 줍니다. 약 3시간마다 갱신됩니다.",
   tip:"화면 왼쪽 아래 ‘earth’를 눌러 표시할 데이터를 바꿔 보세요. 태풍이 올 때 특히 볼만합니다.",
   w:"데이터 상당수를 미국 NOAA에서 받아 오므로 기관 사정에 따라 서비스가 지연될 수 있다는 안내가 있습니다.",
   q:"황사와 미세먼지는 바람을 타고 어떤 경로로 한반도에 들어올까?",ch:"direct"},
- {n:"Windy",t:"바람으로 보는 세계 날씨",u:"https://www.windy.com/",c:"science",f:"partial",m:["탐구","여행"],k:"날씨 기상 태풍 레이더 예보",
+ {n:"Windy",t:"바람으로 보는 세계 날씨",u:"https://www.windy.com/",c:"nature",f:"partial",m:["탐구","여행"],k:"날씨 기상 태풍 레이더 예보",
   d:"전 세계 바람을 움직이는 지도로 보여 주고, 레이더·강수·파도 등 50가지가 넘는 정보 층을 고를 수 있습니다. 여러 예보 모델을 비교할 수도 있습니다.",
   tip:"여행이나 체험학습 전날 강수와 바람을 확인하는 실용 도구로 좋습니다.",
   w:"일부 고급 기능은 유료 프리미엄입니다.",
   q:"예보 모델(ECMWF·GFS)마다 같은 날 예보가 다른 이유는 무엇일까?",ch:"direct"},
- {n:"Explore.org",t:"야생동물 라이브캠",u:"https://explore.org/livecams",c:"science",f:"basic",m:["휴식","탐구"],k:"동물 곰 독수리 라이브캠 자연",
+ {n:"Explore.org",t:"야생동물 라이브캠",u:"https://explore.org/livecams",c:"nature",f:"basic",m:["휴식","탐구"],k:"동물 곰 독수리 라이브캠 자연",
   d:"곰, 독수리, 펭귄 등 세계 각지의 야생동물을 카메라로 지켜보는 자연 라이브캠 네트워크입니다.",
   tip:"알래스카 곰 캠은 연어가 올라오는 여름에 특히 인기가 많습니다.",
   w:"시간대나 계절에 따라 녹화본이 나오거나 동물이 보이지 않을 수 있습니다.",
@@ -545,7 +559,7 @@ var S = [
   w:"모든 날짜와 페이지가 저장된 것은 아니며 이미지가 빠질 수 있습니다.",
   q:"사라진 웹페이지를 보존하는 일은 왜 중요할까? 디지털 기록의 수명은 얼마나 될까?",ch:"search"},
  // rest
- {n:"Earth.fm",t:"지구의 자연 소리 지도",u:"https://earth.fm/nature-soundmap/",c:"rest",f:"partial",m:["휴식"],k:"자연 소리 숲 바다 빗소리 명상",
+ {n:"Earth.fm",t:"지구의 자연 소리 지도",u:"https://earth.fm/nature-soundmap/",c:"nature",f:"partial",m:["휴식"],k:"자연 소리 숲 바다 빗소리 명상",
   d:"세계 곳곳에서 직접 녹음한 숲·바다·빗소리·동물 소리를 지도에서 골라 듣습니다. 비영리 자선단체가 운영합니다.",
   tip:"헤드폰을 끼고 낯선 나라의 숲 소리를 들으며 책을 읽어 보세요.",
   w:"무료 회원은 하루 30분까지 들을 수 있습니다. 무제한 청취·재생목록·오프라인 재생은 유료 멤버십입니다.",
@@ -564,8 +578,8 @@ var S = [
 {"n": "Desmos", "t": "함수 그래프를 직접 움직여 보기", "u": "https://www.desmos.com/calculator", "c": "play", "f": "free", "m": ["탐구", "창작"], "k": "수학 함수 그래프 계산기", "d": "함수식을 입력하면 그래프가 그려지는 온라인 그래프 계산기입니다.", "tip": "y=a*x^2를 입력하고 a 슬라이더를 움직여 보세요.", "w": "그래프 계산기 기본 기능은 무료이며 저장·공유에는 계정이 필요할 수 있습니다.", "q": "계수 a가 변하면 포물선의 모양은 어떻게 달라질까?", "ch": "direct", "pick": true},
 {"n": "GeoGebra", "t": "수학 도형을 움직이는 실험실", "u": "https://www.geogebra.org/", "c": "play", "f": "free", "m": ["탐구", "창작"], "k": "수학 기하 도형 함수", "d": "함수, 기하, 통계 등을 상호작용형 도구로 탐구할 수 있습니다.", "tip": "삼각형의 꼭짓점을 옮기며 내각의 합을 확인해 보세요.", "w": "자료 저장·게시 기능은 계정이 필요할 수 있습니다.", "q": "삼각형의 모양이 달라져도 내각의 합은 왜 일정할까?", "ch": "direct"},
 {"n": "KOSIS 국가통계포털", "t": "우리나라를 숫자로 이해하기", "u": "https://kosis.kr/", "c": "knowledge", "f": "free", "m": ["탐구"], "k": "한국 인구 출산율 창원 통계 데이터", "d": "대한민국 공식 국가통계와 지역별 통계표·시각화 자료를 제공합니다.", "tip": "창원 인구와 출생아 수의 변화를 비교해 보세요.", "w": "통계마다 조사 시점, 단위와 정의를 확인해야 합니다.", "q": "지역별 인구 감소 속도가 다른 이유는 무엇일까?", "ch": "direct", "pick": true},
-{"n": "iNaturalist", "t": "우리 동네 생물 관찰 지도", "u": "https://www.inaturalist.org/observations", "c": "science", "f": "free", "m": ["탐구", "여행"], "k": "생물 식물 동물 생태 시민과학", "d": "시민들이 기록한 동식물 관찰 사진과 분포를 탐색합니다.", "tip": "창원 주변 관찰 기록을 찾아 어떤 생물이 있는지 살펴보세요.", "w": "관찰 기록은 전체 생물 분포를 대표하지 않으며 게시에는 계정이 필요합니다. 개인 위치 공개에 주의하세요.", "q": "도심과 산림의 관찰 생물 종류는 어떻게 다를까?", "ch": "direct"},
-{"n": "OpenStreetMap", "t": "시민들이 함께 만드는 세계지도", "u": "https://www.openstreetmap.org/", "c": "travel", "f": "free", "m": ["여행", "탐구"], "k": "지도 지리 도로 오픈 데이터", "d": "전 세계 참여자가 함께 만드는 지도에서 도로, 공원, 건물 등을 탐색합니다.", "tip": "우리 동네 지도를 다른 지도 서비스와 비교해 보세요.", "w": "지도 정보의 정확도는 지역마다 다르며 편집은 계정이 필요합니다. 데이터 재사용은 라이선스를 확인하세요.", "q": "시민 참여 지도는 상업 지도와 어떤 차이가 있을까?", "ch": "direct"},
+{"n": "iNaturalist", "t": "우리 동네 생물 관찰 지도", "u": "https://www.inaturalist.org/observations", "c": "nature", "f": "free", "m": ["탐구", "여행"], "k": "생물 식물 동물 생태 시민과학", "d": "시민들이 기록한 동식물 관찰 사진과 분포를 탐색합니다.", "tip": "창원 주변 관찰 기록을 찾아 어떤 생물이 있는지 살펴보세요.", "w": "관찰 기록은 전체 생물 분포를 대표하지 않으며 게시에는 계정이 필요합니다. 개인 위치 공개에 주의하세요.", "q": "도심과 산림의 관찰 생물 종류는 어떻게 다를까?", "ch": "direct"},
+{"n": "OpenStreetMap", "t": "시민들이 함께 만드는 세계지도", "u": "https://www.openstreetmap.org/", "c": "world", "f": "free", "m": ["여행", "탐구"], "k": "지도 지리 도로 오픈 데이터", "d": "전 세계 참여자가 함께 만드는 지도에서 도로, 공원, 건물 등을 탐색합니다.", "tip": "우리 동네 지도를 다른 지도 서비스와 비교해 보세요.", "w": "지도 정보의 정확도는 지역마다 다르며 편집은 계정이 필요합니다. 데이터 재사용은 라이선스를 확인하세요.", "q": "시민 참여 지도는 상업 지도와 어떤 차이가 있을까?", "ch": "direct"},
 {"n": "Golfapedia 3D", "t": "세계 골프장을 3D로 미리 라운딩", "u": "https://www.golfapedia.org/", "c": "drive", "f": "free", "m": ["여행", "휴식"], "k": "골프 골프장 코스 3D 공략 플라이오버", "d": "세계 3만여 곳 골프장의 홀 배치를 3D로 돌려 보며 코스를 미리 둘러봅니다. 2017년 Golfflyover로 시작해 지금 이름으로 바뀌었습니다.", "tip": "다음 라운딩 갈 골프장을 찾아 티샷 방향과 벙커 위치를 미리 그려 보세요. 해외 골프 여행지 고를 때도 좋습니다.", "w": "국내 골프장은 데이터가 없거나 실제와 다를 수 있습니다. 자동 접속이 차단되어 이번 점검은 소개 기사와 안내 자료로 확인했습니다.", "q": "TV 중계에서 보던 명문 코스는 동네 골프장과 홀 설계가 어떻게 다를까?", "ch": "search", "pick": true},
 {"n": "OpenGC", "t": "세계 골프장 스코어카드 찾기", "u": "https://www.opengc.net/", "c": "drive", "f": "free", "m": ["여행"], "k": "골프 골프장 스코어카드 파 야드 슬로프 레이팅", "d": "전 세계 3만 곳 이상 골프장의 티별·홀별 파, 거리, 핸디캡 순서, 코스·슬로프 레이팅을 찾아봅니다.", "tip": "자주 가는 골프장의 슬로프 레이팅을 다른 곳과 비교해 보세요. 왜 거기서 점수가 잘 안 나오는지 보일 때가 있습니다.", "w": "이용자가 등록한 데이터가 섞여 있어 실제 스코어카드와 다를 수 있습니다.", "q": "같은 파72인데 골프장마다 체감 난도가 다른 이유는 무엇일까?", "ch": "direct"},
 {"n": "Carsized", "t": "자동차 두 대 크기 나란히 비교", "u": "https://www.carsized.com/", "c": "drive", "f": "free", "m": ["탐구"], "k": "자동차 차량 크기 비교 벤츠 BMW 전장 전폭", "d": "실제 사진 위에 두 차를 겹쳐 길이·너비·높이를 비교합니다. 정면·측면·후면으로 시점을 바꿀 수 있습니다.", "tip": "지금 타는 차와 관심 있는 차를 나란히 놓고 측면 보기로 바꿔 보세요. 주차장 걱정이 숫자로 정리됩니다.", "w": "국내 출시 트림과 해외 제원이 다를 수 있습니다. 보험 광고가 함께 표시됩니다.", "q": "세대가 바뀔수록 같은 차급의 차가 점점 커지는 이유는 무엇일까?", "ch": "direct", "pick": true},
@@ -585,11 +599,11 @@ var S = [
 {"n": "CodePen", "t": "HTML·CSS 디자인 아이디어 창고", "u": "https://codepen.io/", "c": "digital", "f": "basic", "m": ["창작"], "k": "HTML CSS 자바스크립트 웹디자인 애니메이션 코딩", "d": "전 세계 개발자가 만든 HTML·CSS·JS 작품을 보고 코드까지 바로 확인할 수 있는 곳입니다. 버튼, 카드, 애니메이션 아이디어가 가득합니다.", "tip": "'card hover'나 'timeline'으로 검색해 보세요. 마음에 드는 효과는 코드를 열어 내 사이트에 응용할 수 있습니다.", "w": "작품 저장·포크는 가입이 필요하고 일부 기능은 유료(PRO)입니다. 가져다 쓸 때는 작품별 라이선스를 확인하세요.", "q": "좋은 웹 디자인은 어떤 작은 움직임에서 차이가 날까?", "ch": "direct", "pick": true},
 {"n": "OpenProcessing", "t": "코딩으로 그린 움직이는 예술", "u": "https://openprocessing.org/", "c": "digital", "f": "basic", "m": ["창작", "휴식"], "k": "제너러티브 아트 코딩 p5js 수학 예술", "d": "수학 규칙과 코드로 만든 움직이는 그림, 패턴, 작은 게임을 감상하고 직접 고쳐 볼 수 있습니다.", "tip": "인기 스케치를 하나 열고 숫자 하나만 바꿔 실행해 보세요. 그림이 완전히 달라집니다.", "w": "무료 가입으로 공개 스케치를 만들 수 있고, 비공개 기능 등은 유료입니다.", "q": "사람이 그리지 않아도 아름다운 그림이 나오는 규칙은 무엇일까?", "ch": "direct"},
 {"n": "Photopea", "t": "설치 없는 온라인 포토샵", "u": "https://www.photopea.com/", "c": "digital", "f": "basic", "m": ["창작"], "k": "사진 편집 포토샵 PSD 이미지 디자인", "d": "포토샵과 비슷한 화면에서 사진 보정, 합성, PSD 파일 편집을 브라우저로 합니다. 파일은 내 기기 밖으로 올라가지 않는다고 안내합니다.", "tip": "포스터나 썸네일 작업에 써 보세요. 단축키도 포토샵과 거의 같습니다.", "w": "무료판에는 광고가 붙습니다. 큰 파일은 컴퓨터 사양에 따라 느릴 수 있습니다.", "q": "설치형 프로그램과 웹 프로그램의 경계는 어디까지 왔을까?", "ch": "direct"},
-{"n": "OpenGuessr", "t": "여기는 어느 나라일까?", "u": "https://www.openguessr.com/", "c": "travel", "f": "free", "m": ["여행", "탐구"], "k": "지리 게임 스트리트뷰 위치 맞히기 지오게서", "d": "무작위로 떨어진 거리 풍경을 보고 지도에서 위치를 찍는 게임입니다. 가입 없이 무료로 합니다.", "tip": "번호판 색, 도로 차선, 간판 글자로 나라를 좁혀 보세요. 여행 다녀온 나라가 나오면 반갑습니다.", "w": "광고가 있을 수 있습니다. 스트리트뷰 기반이라 휴대폰보다 큰 화면이 편합니다.", "q": "풍경만 보고 나라를 알아보는 단서에는 어떤 것이 있을까?", "ch": "direct", "pick": true},
-{"n": "FlightConnections", "t": "공항별 직항 노선 지도", "u": "https://www.flightconnections.com/", "c": "travel", "f": "partial", "m": ["여행"], "k": "항공 직항 노선 공항 여행 계획", "d": "공항을 누르면 거기서 출발하는 직항 노선이 지도에 선으로 펼쳐집니다. 항공사·동맹별로 걸러 볼 수 있습니다.", "tip": "김해·인천공항을 눌러 직항으로 갈 수 있는 도시를 보세요. 다음 여행지 후보를 고를 때 쓸 만합니다.", "w": "무료는 광고가 있고 지도 조회 횟수에 제한이 있습니다. 광고 제거·무제한은 유료(Premium)입니다. 운항 정보는 예약 전 항공사에서 확인하세요.", "q": "어떤 도시는 왜 직항 노선이 유난히 많을까?", "ch": "direct"},
-{"n": "Rome2Rio", "t": "어디서 어디까지, 가는 방법 전부", "u": "https://www.rome2rio.com/", "c": "travel", "f": "free", "m": ["여행"], "k": "여행 교통 기차 버스 페리 경로", "d": "출발지와 도착지를 넣으면 비행기·기차·버스·페리·자동차 경로를 시간과 대략적인 요금으로 비교해 줍니다.", "tip": "포르투에서 바르셀로나처럼 도시 간 이동을 넣어 보세요. 자유여행 동선 짤 때 가장 먼저 열어 볼 곳입니다.", "w": "요금과 시간은 추정치입니다. 숙소·티켓은 제휴 사이트로 연결되니 예약 전 공식 사이트와 비교하세요.", "q": "같은 거리라도 나라마다 이동 수단이 다른 이유는 무엇일까?", "ch": "direct"},
-{"n": "City Walks", "t": "세계 도시를 걷는 산책 영상", "u": "https://citywalks.live/", "c": "travel", "f": "basic", "m": ["여행", "휴식"], "k": "도시 산책 걷기 영상 랜선 여행 거리 소리", "d": "세계 여러 도시와 해변을 사람 눈높이로 걷는 영상을 모았습니다. 도시 소리와 낮·밤 모드를 고를 수 있습니다.", "tip": "가 보고 싶은 도시를 골라 소리를 켜고 틀어 두세요. 커피 한 잔과 잘 어울립니다.", "w": "유튜브 영상을 불러오는 방식이고 광고로 운영됩니다. 영상이 내려가면 재생되지 않을 수 있습니다.", "q": "영상으로 걷는 도시와 직접 걷는 도시는 무엇이 다를까?", "ch": "direct"},
-{"n": "Atlas Obscura", "t": "세계의 숨은 신기한 장소", "u": "https://www.atlasobscura.com/", "c": "travel", "f": "basic", "m": ["여행", "탐구"], "k": "여행지 숨은 명소 이색 장소 혼자 여행", "d": "유명 관광지가 아닌 세계 곳곳의 기묘하고 독특한 장소와 이야기를 지도와 함께 모은 사이트입니다.", "tip": "다음 여행 도시 이름으로 검색해 보세요. 가이드북에 없는 곳이 꼭 하나씩 나옵니다.", "w": "장소와 글은 무료로 볼 수 있고, 일부 여행 아이디어·이벤트는 유료 멤버십입니다. 방문 전 운영 여부를 확인하세요.", "q": "사람들은 왜 유명하지 않은 장소에 더 끌리기도 할까?", "ch": "direct", "pick": true},
+{"n": "OpenGuessr", "t": "여기는 어느 나라일까?", "u": "https://www.openguessr.com/", "c": "world", "f": "free", "m": ["여행", "탐구"], "k": "지리 게임 스트리트뷰 위치 맞히기 지오게서", "d": "무작위로 떨어진 거리 풍경을 보고 지도에서 위치를 찍는 게임입니다. 가입 없이 무료로 합니다.", "tip": "번호판 색, 도로 차선, 간판 글자로 나라를 좁혀 보세요. 여행 다녀온 나라가 나오면 반갑습니다.", "w": "광고가 있을 수 있습니다. 스트리트뷰 기반이라 휴대폰보다 큰 화면이 편합니다.", "q": "풍경만 보고 나라를 알아보는 단서에는 어떤 것이 있을까?", "ch": "direct", "pick": true},
+{"n": "FlightConnections", "t": "공항별 직항 노선 지도", "u": "https://www.flightconnections.com/", "c": "world", "f": "partial", "m": ["여행"], "k": "항공 직항 노선 공항 여행 계획", "d": "공항을 누르면 거기서 출발하는 직항 노선이 지도에 선으로 펼쳐집니다. 항공사·동맹별로 걸러 볼 수 있습니다.", "tip": "김해·인천공항을 눌러 직항으로 갈 수 있는 도시를 보세요. 다음 여행지 후보를 고를 때 쓸 만합니다.", "w": "무료는 광고가 있고 지도 조회 횟수에 제한이 있습니다. 광고 제거·무제한은 유료(Premium)입니다. 운항 정보는 예약 전 항공사에서 확인하세요.", "q": "어떤 도시는 왜 직항 노선이 유난히 많을까?", "ch": "direct"},
+{"n": "Rome2Rio", "t": "어디서 어디까지, 가는 방법 전부", "u": "https://www.rome2rio.com/", "c": "world", "f": "free", "m": ["여행"], "k": "여행 교통 기차 버스 페리 경로", "d": "출발지와 도착지를 넣으면 비행기·기차·버스·페리·자동차 경로를 시간과 대략적인 요금으로 비교해 줍니다.", "tip": "포르투에서 바르셀로나처럼 도시 간 이동을 넣어 보세요. 자유여행 동선 짤 때 가장 먼저 열어 볼 곳입니다.", "w": "요금과 시간은 추정치입니다. 숙소·티켓은 제휴 사이트로 연결되니 예약 전 공식 사이트와 비교하세요.", "q": "같은 거리라도 나라마다 이동 수단이 다른 이유는 무엇일까?", "ch": "direct"},
+{"n": "City Walks", "t": "세계 도시를 걷는 산책 영상", "u": "https://citywalks.live/", "c": "world", "f": "basic", "m": ["여행", "휴식"], "k": "도시 산책 걷기 영상 랜선 여행 거리 소리", "d": "세계 여러 도시와 해변을 사람 눈높이로 걷는 영상을 모았습니다. 도시 소리와 낮·밤 모드를 고를 수 있습니다.", "tip": "가 보고 싶은 도시를 골라 소리를 켜고 틀어 두세요. 커피 한 잔과 잘 어울립니다.", "w": "유튜브 영상을 불러오는 방식이고 광고로 운영됩니다. 영상이 내려가면 재생되지 않을 수 있습니다.", "q": "영상으로 걷는 도시와 직접 걷는 도시는 무엇이 다를까?", "ch": "direct"},
+{"n": "Atlas Obscura", "t": "세계의 숨은 신기한 장소", "u": "https://www.atlasobscura.com/", "c": "world", "f": "basic", "m": ["여행", "탐구"], "k": "여행지 숨은 명소 이색 장소 혼자 여행", "d": "유명 관광지가 아닌 세계 곳곳의 기묘하고 독특한 장소와 이야기를 지도와 함께 모은 사이트입니다.", "tip": "다음 여행 도시 이름으로 검색해 보세요. 가이드북에 없는 곳이 꼭 하나씩 나옵니다.", "w": "장소와 글은 무료로 볼 수 있고, 일부 여행 아이디어·이벤트는 유료 멤버십입니다. 방문 전 운영 여부를 확인하세요.", "q": "사람들은 왜 유명하지 않은 장소에 더 끌리기도 할까?", "ch": "direct", "pick": true},
 {"n": "Scale of the Universe", "t": "원자부터 우주 끝까지 크기 여행", "u": "https://scaleofuniverse.com/", "c": "science", "f": "free", "m": ["탐구", "휴식"], "k": "우주 크기 비교 원자 은하 과학", "d": "스크롤 하나로 사람 크기에서 세포, 원자까지 작아졌다가 지구, 태양계, 은하까지 커지는 크기 탐험입니다. 물체를 누르면 설명이 나옵니다.", "tip": "사람에서 시작해 한 방향으로 끝까지 스크롤해 보세요. 생각보다 오래 걸립니다.", "w": "영어 설명이며 기념품 구매 팝업이 뜰 수 있습니다.", "q": "사람은 원자와 우주 중 어느 쪽에 더 가까운 크기일까?", "ch": "direct"},
 {"n": "World History Encyclopedia", "t": "지도·연표로 보는 세계사", "u": "https://www.worldhistory.org/", "c": "culture", "f": "free", "m": ["탐구", "여행"], "k": "세계사 역사 백과사전 연표 지도", "d": "고대부터 근세까지 세계사 글, 지도, 연표, 사진을 무료로 보는 비영리 역사 백과사전입니다.", "tip": "여행 갈 도시나 나라 이름으로 검색해 보세요. 유적이 다르게 보입니다.", "w": "영어 중심이며 일부 글만 다른 언어로 번역되어 있습니다. 회원 가입과 기부는 선택입니다.", "q": "같은 시대 동양과 서양에서는 각각 무슨 일이 있었을까?", "ch": "direct"},
 {"n": "Lichess", "t": "광고 없는 무료 체스", "u": "https://lichess.org/", "c": "play", "f": "free", "m": ["탐구"], "k": "체스 두뇌 게임 퍼즐 오픈소스", "d": "전 세계 사람과 체스를 두거나 컴퓨터와 대국하고, 매일 체스 퍼즐을 풉니다. 100% 무료, 광고 없는 오픈소스 서비스입니다.", "tip": "'퍼즐' 메뉴에서 하루 몇 문제씩 풀어 보세요. 실력에 맞춰 난도가 조절됩니다.", "w": "랭크 기록을 남기려면 무료 가입이 필요합니다. 온라인 대국 채팅은 끌 수 있습니다.", "q": "체스 AI는 사람과 어떻게 다르게 수를 읽을까?", "ch": "direct"},
@@ -599,10 +613,34 @@ var S = [
 {"n": "Jigsaw Explorer", "t": "풍경 사진 직소 퍼즐", "u": "https://www.jigsawexplorer.com/", "c": "play", "f": "basic", "m": ["휴식"], "k": "직소 퍼즐 풍경 사진 두뇌 휴식", "d": "아름다운 풍경 사진으로 온라인 직소 퍼즐을 맞춥니다. 조각 수를 골라 난도를 조절하고, 매일 새 퍼즐이 올라옵니다.", "tip": "조각 수를 50개쯤으로 시작해 보세요. 머리 비우기에 좋습니다.", "w": "광고가 표시될 수 있습니다. 큰 화면에서 하는 편이 훨씬 편합니다.", "q": "퍼즐을 맞출 때 가장자리부터 하는 전략은 왜 효과적일까?", "ch": "direct"},
 {"n": "Sudoku.com", "t": "난이도별 스도쿠", "u": "https://sudoku.com/", "c": "play", "f": "basic", "m": ["휴식", "탐구"], "k": "스도쿠 숫자 퍼즐 두뇌 게임", "d": "쉬움부터 전문가까지 난이도별 스도쿠를 브라우저에서 바로 풉니다. 매일 도전 과제도 있습니다.", "tip": "출퇴근 전후 5분씩 '보통' 난이도로 시작해 보세요.", "w": "무료이며 광고로 운영됩니다.", "q": "스도쿠 한 문제에 정답이 하나뿐이려면 숫자가 최소 몇 개 있어야 할까?", "ch": "direct"},
 {"n": "The Pudding", "t": "데이터로 쓴 재미있는 이야기", "u": "https://pudding.cool/", "c": "knowledge", "f": "free", "m": ["탐구", "휴식"], "k": "데이터 시각화 에세이 음악 문화 통계", "d": "음악, 영화, 스포츠, 일상 이야기를 데이터와 움직이는 그래프로 풀어낸 시각 에세이 매체입니다. 매달 새 글이 올라옵니다.", "tip": "음악 관련 글부터 읽어 보세요. 스크롤할 때마다 그래프가 바뀌는 구성도 HTML 제작에 참고가 됩니다.", "w": "영어 사이트입니다. 후원과 뉴스레터는 선택입니다.", "q": "숫자 이야기를 지루하지 않게 전하는 비결은 무엇일까?", "ch": "direct"},
-{"n": "Rainy Mood", "t": "언제든 켜는 빗소리", "u": "https://www.rainymood.com/", "c": "rest", "f": "free", "m": ["휴식"], "k": "빗소리 백색소음 집중 수면 휴식", "d": "가입도 광고도 없이 누르자마자 빗소리가 흘러나옵니다. 책 읽거나 일할 때 배경으로 틀어 두기 좋습니다.", "tip": "좋아하는 음악과 함께 틀어 보세요. 카페 창가 자리 분위기가 납니다.", "w": "앱과 추가 소리는 유료일 수 있습니다.", "q": "빗소리는 왜 마음을 차분하게 만들까?", "ch": "direct"}
+{"n": "Rainy Mood", "t": "언제든 켜는 빗소리", "u": "https://www.rainymood.com/", "c": "rest", "f": "free", "m": ["휴식"], "k": "빗소리 백색소음 집중 수면 휴식", "d": "가입도 광고도 없이 누르자마자 빗소리가 흘러나옵니다. 책 읽거나 일할 때 배경으로 틀어 두기 좋습니다.", "tip": "좋아하는 음악과 함께 틀어 보세요. 카페 창가 자리 분위기가 납니다.", "w": "앱과 추가 소리는 유료일 수 있습니다.", "q": "빗소리는 왜 마음을 차분하게 만들까?", "ch": "direct"},
+{"n": "AirPano", "t": "세계 절경을 360° 하늘에서", "u": "https://www.airpano.com/360photo_list.php", "c": "nature", "f": "free", "m": ["여행", "휴식"], "k": "360 파노라마 항공 절경 폭포 빙하 에베레스트 파타고니아", "d": "드론과 헬기로 찍은 세계 절경을 360도로 돌려 봅니다. 에베레스트, 파타고니아, 바이칼호, 세계의 폭포, 오로라 같은 곳이 가득합니다.", "tip": "목록에서 '폭포'나 '빙하'를 골라 화면을 손가락으로 끌어 보세요. 큰 화면일수록 감동이 커집니다.", "w": "감상은 무료이며, 가격표 메뉴는 사진·영상 상업 이용을 위한 것입니다. 오래된 작품은 화질이 낮을 수 있습니다.", "q": "같은 풍경도 하늘에서 내려다보면 왜 전혀 다르게 느껴질까?", "ch": "direct", "pick": true},
+{"n": "Light Pollution Map", "t": "별 잘 보이는 곳 찾는 빛공해 지도", "u": "https://www.lightpollutionmap.info/", "c": "star", "f": "free", "m": ["별", "여행"], "k": "빛공해 은하수 별 관측지 보틀 등급 영양", "d": "위성 자료로 만든 세계 빛공해 지도입니다. 색이 어두울수록 별이 잘 보이는 곳이라, 은하수 보러 갈 곳을 고를 때 가장 먼저 열어 볼 지도입니다.", "tip": "경남·경북 지도를 확대해 어두운 지역을 찾아보세요. 경북 영양 같은 국제밤하늘보호공원이 왜 그곳에 있는지 보입니다.", "w": "웹은 무료이고 광고가 있을 수 있습니다. 광고 없는 앱은 유료입니다. 실제 별 보기는 날씨와 달 밝기도 함께 봐야 합니다.", "q": "도시에서 몇 km 떨어지면 은하수가 보이기 시작할까?", "ch": "direct", "pick": true},
+{"n": "Clear Outside", "t": "오늘 밤 별 보기 날씨 예보", "u": "https://clearoutside.com/", "c": "star", "f": "free", "m": ["별"], "k": "천체관측 예보 구름 달 위상 박명 별 보기 날씨", "d": "천체관측용 날씨 예보입니다. 시간별 구름량, 달의 위상, 천문 박명 시간, 하늘 밝기 등급을 7일치 보여 줍니다.", "tip": "별 보러 가기 전날 목적지를 넣어 보세요. 초록색 시간대가 별 보기 좋은 때입니다.", "w": "영어 사이트이며 예보는 바뀔 수 있습니다. 출발 직전에 한 번 더 확인하세요.", "q": "맑은 날인데도 별이 잘 안 보이는 날은 무엇 때문일까?", "ch": "direct"},
+{"n": "천문우주지식정보 (한국천문연구원)", "t": "해·달 뜨는 시각과 이달의 천문현상", "u": "https://astro.kasi.re.kr/", "c": "star", "f": "free", "m": ["별", "탐구"], "k": "월출 월몰 일출 일몰 천문현상 유성우 일식 월식 별자리", "d": "한국천문연구원이 운영합니다. 지역별 해·달 출몰 시각, 이달의 천문현상, 별자리, 일식·월식 정보를 제공합니다.", "tip": "'월별 천문현상'에서 유성우 극대 날짜를 확인하고, 그날 달이 언제 지는지 함께 보세요.", "w": "공공기관 사이트라 화면이 단순합니다. 날씨 정보는 따로 확인해야 합니다.", "q": "보름달이 뜨는 날에는 왜 유성우를 보기 어려울까?", "ch": "direct", "pick": true},
+{"n": "NASA 오늘의 천문 사진 (APOD)", "t": "매일 하나씩 올라오는 우주 사진", "u": "https://science.nasa.gov/apod/", "c": "star", "f": "free", "m": ["별", "휴식"], "k": "우주 사진 은하수 성운 천문 NASA", "d": "1995년부터 매일 한 장씩 올라오는 우주 사진과 천문학자의 설명입니다. 은하수, 성운, 행성, 오로라 사진을 감상할 수 있습니다.", "tip": "아침마다 열어 오늘의 사진을 보세요. 지난 사진 모음에서 '은하수'를 찾아보는 재미도 있습니다.", "w": "영어 설명이며 사진마다 저작권 조건이 다릅니다.", "q": "사진 속 별빛은 몇 년 전에 출발한 빛일까?", "ch": "direct"},
+{"n": "ESO 천문대 웹캠", "t": "칠레 아타카마의 은하수 실시간", "u": "https://www.eso.org/public/outreach/webcams/", "c": "star", "f": "free", "m": ["별", "여행"], "k": "칠레 아타카마 천문대 은하수 라실라 VLT 웹캠", "d": "유럽남방천문대가 칠레 사막의 천문대 풍경을 실시간으로 보여 줍니다. 라실라 야간 카메라에서는 은하수가 떠 있는 밤하늘을 볼 수 있습니다.", "tip": "한국 시간 오전 10시~오후 4시쯤 열어 보세요. 그때가 칠레의 밤입니다.", "w": "웹캠마다 갱신 주기가 다르며 날씨나 점검으로 꺼져 있을 수 있습니다.", "q": "세계 큰 천문대들은 왜 사막이나 높은 산 위에 있을까?", "ch": "direct", "pick": true},
+{"n": "마우나케아 StarCam", "t": "하와이 천문대 밤하늘 생중계", "u": "https://www.cfht.hawaii.edu/en/gallery/starcam.php", "c": "star", "f": "free", "m": ["별", "휴식"], "k": "하와이 마우나케아 스바루 망원경 별 생중계 유성우", "d": "하와이 마우나케아 정상의 초고감도 카메라가 밤하늘을 생중계합니다. 스바루 망원경 쪽 카메라와 함께 유성우, 월식, 구름 흐름까지 볼 수 있습니다.", "tip": "한국 시간 오후 4시~밤 11시쯤이 하와이의 밤입니다. 유성우 극대일에 틀어 두면 특히 좋습니다.", "w": "유튜브 생중계 방식이며 날씨·점검에 따라 중단될 수 있습니다.", "q": "빛공해 없는 하늘에서는 별이 몇 배나 더 보일까?", "ch": "search"},
+{"n": "Lights Over Lapland 오로라캠", "t": "스웨덴 아비스코의 오로라 카메라", "u": "https://lightsoverlapland.com/aurora-webcam/", "c": "star", "f": "free", "m": ["별", "여행"], "k": "오로라 웹캠 스웨덴 아비스코 북극", "d": "오로라 명소인 스웨덴 아비스코 국립공원의 하늘을 비추는 웹캠입니다. 언젠가 떠날 오로라 여행의 설렘을 미리 맛볼 수 있습니다.", "tip": "겨울철(9~3월) 한국 시간 새벽~아침에 열어 보세요. 현지 밤 시간입니다.", "w": "오로라 투어 업체의 사이트라 예약 홍보가 함께 있습니다. 여름에는 백야로 오로라가 보이지 않습니다.", "q": "오로라는 왜 극지방에서만 잘 보일까?", "ch": "search"},
+{"n": "Heavens-Above", "t": "국제우주정거장 지나가는 시각", "u": "https://www.heavens-above.com/", "c": "star", "f": "free", "m": ["별", "탐구"], "k": "ISS 국제우주정거장 인공위성 스타링크 통과 예보", "d": "내 위치 위로 국제우주정거장(ISS)이나 인공위성이 언제, 어느 방향으로 지나가는지 알려 줍니다.", "tip": "위치를 창원으로 맞추고 ISS 10일 예보를 보세요. 밝게 지나가는 날 가족과 함께 찾아보면 재미있습니다.", "w": "영어 사이트이며 무료로 쓰고 후원은 선택입니다.", "q": "우주정거장은 왜 해 질 녘과 새벽에만 밝게 보일까?", "ch": "direct"},
+{"n": "DarkSky International", "t": "세계 밤하늘 보호구역 찾기", "u": "https://darksky.org/", "c": "star", "f": "free", "m": ["별", "여행"], "k": "국제밤하늘보호공원 다크스카이 별 여행 영양", "d": "빛공해를 줄이는 국제 단체입니다. 별이 잘 보이도록 지정된 세계 밤하늘 보호구역을 찾아볼 수 있습니다. 경북 영양 국제밤하늘보호공원이 아시아 최초로 지정된 곳입니다.", "tip": "뉴질랜드 테카포, 하와이, 칠레 같은 버킷리스트 여행지가 보호구역인지 찾아보세요.", "w": "영어 사이트이며 후원·가입 안내가 많습니다. 이번 점검에서는 자동 접속이 막혀 공식 소개 자료로 확인했습니다.", "q": "별을 지키려면 가로등을 어떻게 바꿔야 할까?", "ch": "search"},
+{"n": "대한민국 구석구석", "t": "한국관광공사 국내 여행 정보", "u": "https://korean.visitkorea.or.kr/", "c": "korea", "f": "free", "m": ["여행"], "k": "국내 여행 여행지 축제 여행코스 경남", "d": "한국관광공사가 운영하는 국내 여행 정보 사이트입니다. 지역별 여행지, 계절 명소, 축제 달력, 테마 여행 코스를 찾을 수 있습니다.", "tip": "지역을 '경남'으로 골라 아직 안 가 본 곳을 찾아보세요. 주말 당일치기 후보가 금방 생깁니다.", "w": "축제 일정은 바뀔 수 있으니 출발 전 해당 지자체 공지를 확인하세요.", "q": "사람들은 왜 같은 지역도 계절마다 다시 찾아갈까?", "ch": "direct", "pick": true},
+{"n": "두루누비", "t": "해파랑길·남파랑길 등 걷기길 지도", "u": "https://www.durunubi.kr/", "c": "korea", "f": "free", "m": ["여행", "휴식"], "k": "코리아둘레길 남파랑길 해파랑길 걷기 트레킹 자전거길", "d": "한국관광공사가 운영하는 걷기·자전거 여행길 정보 서비스입니다. 코리아둘레길(해파랑·남파랑·서해랑·DMZ 평화의 길)의 코스를 지도로 보여 줍니다.", "tip": "남파랑길 창원·통영 구간을 찾아보세요. 집 가까운 바닷길부터 하나씩 걸어 보는 재미가 있습니다.", "w": "현장 사정으로 코스가 바뀌거나 통제될 수 있습니다. 걷기 전 최신 공지를 확인하세요.", "q": "걷기 여행은 차로 가는 여행과 무엇이 다를까?", "ch": "direct", "pick": true},
+{"n": "숲나들e", "t": "전국 자연휴양림 한곳에서", "u": "https://www.foresttrip.go.kr/", "c": "korea", "f": "basic", "m": ["여행", "휴식"], "k": "자연휴양림 숲 숙소 예약 캠핑 산림청", "d": "산림청이 운영하는 전국 자연휴양림 통합 사이트입니다. 휴양림별 숙소, 야영장, 숲길 정보를 보고 예약할 수 있습니다.", "tip": "주말 예약은 경쟁이 치열합니다. 평일이나 비수기 날짜부터 찾아보세요.", "w": "정보 보기는 무료이고 숙박·야영은 유료이며 예약에 회원 가입이 필요합니다.", "q": "숲에서 하룻밤 자는 것만으로 왜 몸이 가벼워질까?", "ch": "direct"},
+{"n": "국립공원공단", "t": "국립공원 탐방로와 실시간 영상", "u": "https://www.knps.or.kr/", "c": "korea", "f": "free", "m": ["여행", "휴식"], "k": "국립공원 지리산 설악산 탐방로 CCTV 실시간 영상", "d": "전국 국립공원의 탐방로, 탐방 통제 정보, 대피소·야영장 예약을 안내합니다. 지리산 천왕봉, 설악산 울산바위 등의 실시간 영상도 볼 수 있습니다.", "tip": "'실시간 영상' 메뉴(모바일은 안전한 탐방 → 기상정보 → 실시간 영상)에서 오늘의 산 풍경을 확인해 보세요.", "w": "자동 접속이 막혀 이번 점검은 공식 안내 자료로 확인했습니다. 영상은 현장 사정으로 중단될 수 있습니다.", "q": "같은 산도 해발 높이에 따라 날씨가 얼마나 다를까?", "ch": "search"},
+{"n": "강원 국립공원 실시간 영상", "t": "설악산·오대산·치악산·태백산 지금 풍경", "u": "https://www.weather.go.kr/gangwon/maple/cctv_knps.php", "c": "korea", "f": "free", "m": ["여행", "휴식"], "k": "설악산 울산바위 오대산 치악산 태백산 CCTV 단풍 눈꽃", "d": "강원지방기상청이 설악산 울산바위, 오대산 두로령, 치악산 상원사, 태백산 천제단의 지금 모습을 보여 줍니다.", "tip": "첫눈 소식이 들리는 날 울산바위 화면을 열어 보세요. 단풍철에는 단풍 실황 사진도 함께 볼 수 있습니다.", "w": "기상·통신 상황에 따라 영상이 멈출 수 있습니다.", "q": "단풍은 왜 산꼭대기에서부터 내려올까?", "ch": "direct"},
+{"n": "제주올레", "t": "제주 바다와 마을을 걷는 길", "u": "https://www.jejuolle.org/", "c": "korea", "f": "free", "m": ["여행", "휴식"], "k": "제주 올레길 걷기 코스 트레킹 바다", "d": "제주올레 공식 사이트입니다. 제주 해안과 마을을 잇는 27개 코스의 지도, 거리, 난이도를 볼 수 있습니다.", "tip": "코스 지도를 보며 다음 제주 여행에 걸을 한 코스를 골라 두세요.", "w": "코스별 통제·우회 공지를 출발 전에 확인하세요. 여권·기념품은 유료입니다.", "q": "걷는 길 하나가 어떻게 지역을 바꿀 수 있을까?", "ch": "direct"},
+{"n": "비짓제주", "t": "제주 공식 관광 정보", "u": "https://www.visitjeju.net/kr", "c": "korea", "f": "free", "m": ["여행"], "k": "제주 관광지 오름 계절 명소 여행 코스", "d": "제주관광공사가 운영하는 공식 관광 포털입니다. 오름, 해변, 숲길 같은 자연 명소와 계절별 추천 코스를 찾을 수 있습니다.", "tip": "'테마여행'에서 오름이나 별 보기 좋은 곳을 찾아보세요.", "w": "숙소·렌터카는 외부 예약 사이트로 연결됩니다.", "q": "제주의 오름은 어떻게 만들어졌을까?", "ch": "direct"},
+{"n": "EarthCam", "t": "세계 유명 도시 실시간 카메라", "u": "https://www.earthcam.com/", "c": "world", "f": "basic", "m": ["여행", "휴식"], "k": "웹캠 실시간 뉴욕 타임스퀘어 도시 관광지", "d": "뉴욕 타임스퀘어, 더블린, 라스베이거스 등 세계 도시와 항구, 해변을 실시간 카메라로 봅니다.", "tip": "한국의 아침 시간에 뉴욕의 밤을, 밤에는 유럽의 아침을 열어 보세요. 시차가 실감 납니다.", "w": "광고가 많고 일부 카메라는 회원 전용일 수 있습니다.", "q": "같은 순간 지구 반대편은 어떤 하루를 보내고 있을까?", "ch": "direct"},
+{"n": "미국 국립공원 (NPS)", "t": "그랜드캐니언·옐로스톤 여행 정보", "u": "https://www.nps.gov/", "c": "world", "f": "free", "m": ["여행", "별"], "k": "미국 국립공원 그랜드캐니언 옐로스톤 요세미티 웹캠", "d": "미국 국립공원관리청 공식 사이트입니다. 400곳이 넘는 공원의 정보, 사진, 웹캠, 별 관측 프로그램을 찾을 수 있습니다.", "tip": "공원 이름으로 들어가 'Webcams' 메뉴를 찾아보세요. 옐로스톤 간헐천 웹캠이 특히 인기입니다.", "w": "영어 사이트입니다. 공원별 입장료와 예약 제도는 현지 공지를 확인하세요.", "q": "국립공원은 왜 '미국 최고의 아이디어'라는 말을 들을까?", "ch": "direct"},
+{"n": "스위스 관광청", "t": "알프스·호수·기차 여행", "u": "https://www.myswitzerland.com/ko/", "c": "world", "f": "free", "m": ["여행", "휴식"], "k": "스위스 알프스 융프라우 마터호른 기차 웹캠 호수", "d": "스위스 관광청 공식 사이트(한국어 지원)입니다. 알프스 하이킹, 호수, 파노라마 기차 여행 정보와 전국 웹캠 지도를 볼 수 있습니다.", "tip": "'웹캠 갤러리'에서 마터호른이나 융프라우 실시간 풍경을 열어 보세요.", "w": "호텔·투어는 외부 예약으로 연결됩니다. 일부 메뉴는 영어로만 나옵니다.", "q": "스위스 기차는 어떻게 높은 산을 오를까?", "ch": "direct"},
+{"n": "Visit Norway", "t": "피오르와 오로라의 나라", "u": "https://www.visitnorway.com/", "c": "world", "f": "free", "m": ["여행", "별"], "k": "노르웨이 피오르 오로라 로포텐 드라이브", "d": "노르웨이 관광청 사이트입니다. 서부 피오르, 로포텐 제도, 북부 오로라 여행, 절경 드라이브 코스를 소개합니다.", "tip": "'Northern Lights' 페이지에서 오로라 보기 좋은 시기와 지역을 확인해 보세요.", "w": "영어 중심이며 숙소·투어는 파트너 예약 링크입니다.", "q": "피오르는 어떻게 생겨났을까?", "ch": "direct"},
+{"n": "Visit Iceland", "t": "빙하·화산·폭포·오로라", "u": "https://www.visiticeland.com/", "c": "world", "f": "free", "m": ["여행", "별"], "k": "아이슬란드 빙하 화산 폭포 오로라 링로드", "d": "아이슬란드 공식 관광 사이트입니다. 지역별 자연 명소, 여행 코스, 인터랙티브 지도를 제공합니다.", "tip": "인터랙티브 지도로 링로드 일주 코스를 미리 그려 보세요.", "w": "영어 사이트입니다. 겨울에는 도로 통제가 잦으니 현지 도로 정보를 따로 확인하세요.", "q": "불(화산)과 얼음(빙하)이 한 섬에 함께 있는 이유는 무엇일까?", "ch": "direct"},
+{"n": "New Zealand Tourism", "t": "호수·산맥·별빛 마을", "u": "https://www.newzealand.com/", "c": "world", "f": "free", "m": ["여행", "별"], "k": "뉴질랜드 테카포 호수 은하수 밀퍼드 사운드 여행", "d": "뉴질랜드 관광청 사이트입니다. 테카포 호수의 은하수, 밀퍼드 사운드, 남섬 드라이브 같은 대자연 여행 정보를 찾을 수 있습니다.", "tip": "'Tekapo'나 'stargazing'으로 검색해 보세요. 세계적인 별빛 보호구역 여행 정보가 나옵니다.", "w": "영어 사이트입니다. 숙소·투어는 외부 예약으로 연결됩니다.", "q": "남반구 밤하늘에서는 어떤 별자리가 보일까?", "ch": "direct"}
 ];
 S.forEach(function(s,i){s.i=i;s.no=i+1;});
 var TOTAL=S.length;
+if(document.getElementById("f-cats"))document.getElementById("f-cats").textContent=CATS.length;
 [].forEach.call(document.querySelectorAll(".n-total"),function(e){e.textContent=TOTAL;});
 
 /* storage (safe) */
@@ -620,13 +658,13 @@ function toast(msg){var t=$("toast");t.textContent=msg;t.classList.add("on");cle
 $("f-free").textContent=S.filter(function(s){return s.f==="free";}).length;
 
 /* globe pins */
-var pinPos=[[150,110],[250,100],[310,170],[290,260],[220,310],[130,290],[95,210],[200,175],[160,240],[250,215]];
+var pinPos=[[140,120],[255,105],[300,200],[245,290],[135,275],[185,190]];
 var pg=$("pins"), html="";
-CATS.forEach(function(c,i){var p=pinPos[i];
+CATS.slice(0,6).forEach(function(c,i){var p=pinPos[i];
   html+='<g class="pin" tabindex="0" role="link" aria-label="'+esc(c.short)+' 테마로 이동" data-cat="'+c.id+'">'+
   '<circle cx="'+p[0]+'" cy="'+p[1]+'" r="16" fill="'+c.color+'" opacity=".18"/>'+
   '<circle class="dot" cx="'+p[0]+'" cy="'+p[1]+'" r="7" fill="'+c.color+'" stroke="#FBF8F1" stroke-width="2.5"/>'+
-  '<text x="'+(p[0]+12)+'" y="'+(p[1]-10)+'" font-size="11.5" font-weight="800" fill="#1B2A2F" font-family="Pretendard Variable, sans-serif">'+esc(c.short)+'</text></g>';});
+  '<text x="'+(p[0]+12)+'" y="'+(p[1]-10)+'" font-size="13" font-weight="800" fill="#1B2A2F" font-family="Pretendard Variable, sans-serif">'+esc(c.short)+'</text></g>';});
 pg.innerHTML=html;
 function pinGo(e){var g=e.target.closest(".pin");if(!g)return;state.cat=g.getAttribute("data-cat");state.free="";state.q="";$("q").value="";render();syncChips();
   var el=$("explore");el.scrollIntoView({behavior:"smooth"});}
@@ -757,6 +795,7 @@ function draw(){
   $("pass-more").addEventListener("click",function(e){openSheet(s.i,e.target);});
 }
 $("draw").addEventListener("click",draw);
+[].forEach.call(document.querySelectorAll(".quick"),function(b){b.addEventListener("click",function(){state.cat=b.getAttribute("data-cat");state.free="";state.q="";$("q").value="";render();syncChips();$("explore").scrollIntoView({behavior:"smooth"});});});
 $("hero-random").addEventListener("click",function(){draw();$("pass-sec").scrollIntoView({behavior:"smooth",block:"center"});});
 
 /* infographic */
